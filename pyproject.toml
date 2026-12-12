@@ -8,3 +8,9 @@ name = "python-jenkins-project"
 version = "1.0.0"
 description = "Python Flask Jenkins project"
 requires-python = ">=3.9"
+dependencies = [
+    "Flask"
+]
+
+[tool.setuptools]
+py-modules = ["app"]
